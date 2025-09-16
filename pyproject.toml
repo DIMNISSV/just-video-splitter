@@ -1,0 +1,16 @@
+# pyproject.toml
+
+[tool.poetry]
+name = "just-video-splitter"
+version = "0.1.0"
+description = "A command-line tool to split and merge video files without re-encoding using FFmpeg."
+authors = ["Dmitriy Denissov <dimnissv@yandex.kz>"]
+readme = "README.md"
+license = "MIT"
+repository = "https://github.com/dimnissv/just-video-splitter"
+
+[tool.poetry.dependencies]
+python = "^3.8"
+
+[tool.poetry.scripts]
+video-splitter = "video_splitter.__main__:main"
